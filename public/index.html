@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaTech Announcement Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📢 NexaTech Announcement Portal</h1>
+
+    <div class="top">
+
+        <input
+            type="text"
+            id="username"
+            placeholder="Enter Username">
+
+        <select id="role">
+            <option value="Lecturer">Lecturer</option>
+            <option value="Student">Student</option>
+        </select>
+
+        <button id="connectBtn">
+            Connect
+        </button>
+
+    </div>
+
+    <div class="server">
+        Connected Server:
+        <span id="serverName">
+            Not Connected
+        </span>
+    </div>
+
+    <div class="main">
+
+        <div class="messages">
+
+            <h2>Messages</h2>
+
+            <div id="chatBox"></div>
+
+            <div class="sendArea">
+
+                <input
+                    type="text"
+                    id="message"
+                    placeholder="Type your message">
+
+                <button id="sendBtn">
+                    Send
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="users">
+
+            <h2>Connected Users</h2>
+
+            <ul id="userList"></ul>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
